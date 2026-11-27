@@ -2,25 +2,14 @@
 product: adobe campaign
 title: Journey Orchestration限制
 description: 了解有关Journey Orchestration限制的更多信息
-feature: Journeys
-role: User
-level: Beginner
+badge: label="旧版" type="Informative"
 exl-id: fef039ae-c04d-4198-a082-4be27710255f
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-    internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '637'
+source-wordcount: '638'
 ht-degree: 60%
 ---
 # 限制 {#limitations}

@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 更新轮廓
 description: 更新轮廓
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: eaf2c795-0920-4b9c-9f06-801e43c1844b
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '398'
+source-wordcount: '399'
 ht-degree: 16%
-
 ---
-
 # 更新轮廓 {#update-profile}
 
 
@@ -44,13 +40,13 @@ ht-degree: 16%
 
    ![](../assets/profileupdate0.png)
 
-1. 从列表中选择架构。
+1. 从列表中Select架构。
 
 1. 单击&#x200B;**字段**&#x200B;以选择要更新的字段。 只能选择一个字段。
 
    ![](../assets/profileupdate2.png)
 
-1. 从列表中选择数据集。
+1. 从列表中Select数据集。
 
    >[!NOTE]
    >

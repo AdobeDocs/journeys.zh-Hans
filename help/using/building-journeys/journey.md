@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 关于历程构建
 description: 作为企业用户，了解如何组合事件、编排和行为活动以生成历程。
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: 540b5142-9323-4cc1-9b5a-3fa20a5945bf
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '617'
+source-wordcount: '618'
 ht-degree: 28%
-
 ---
-
 # 创建历程 {#concept_gq5_sqt_52b}
 
 

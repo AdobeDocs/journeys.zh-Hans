@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 时区管理
 description: 了解时区管理
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: c0e67849-caa0-4045-94ed-38e483054e1d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '334'
+source-wordcount: '335'
 ht-degree: 23%
-
 ---
-
 # 时区管理 {#timezone_management}
 
 

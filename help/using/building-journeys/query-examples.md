@@ -2,16 +2,13 @@
 title: 查询示例
 description: 查询示例
 topic: Content Management
-role: User
-level: Intermediate
 exl-id: 07d25f8e-0065-4410-9895-ffa15d6447bb
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="旧版" type="Informative"
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '1341'
+source-wordcount: '1342'
 ht-degree: 6%
-
 ---
-
 # 查询示例{#query-examples}
 
 

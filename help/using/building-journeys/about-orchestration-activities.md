@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 关于编排活动
 description: 了解编排活动
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: 3c2de723-d990-43f5-b39d-2348de62bbcc
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '86'
+source-wordcount: '87'
 ht-degree: 75%
-
 ---
-
 # 关于编排活动 {#concept_ksq_2rt_52b}
 
 

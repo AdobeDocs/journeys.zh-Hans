@@ -2,25 +2,14 @@
 product: adobe campaign
 title: 将事件发送到Journey Orchestration的其他步骤
 description: 了解将事件发送到Journey Orchestration的其他步骤
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: 11e337c6-5e05-4898-9953-b6b821af8fd1
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '379'
+source-wordcount: '380'
 ht-degree: 17%
 ---
 # 将事件发送到[!DNL Journey Orchestration]的其他步骤 {#concept_xrz_n1q_y2b}
@@ -49,7 +38,7 @@ ht-degree: 17%
 1. 对流式引入API URL（称为入口）设置POST API调用。
 1. 在流摄取API调用主体（“数据部分”）中使用您从[!DNL Journey Orchestration]复制的有效负载。 有关示例，请参阅下文
 1. 确定从何处获取有效负载中存在的所有变量。 示例：如果事件应传递地址，则粘贴的有效负载将显示“address”：“string”。 “string”应替换为自动填充正确值的变量，即向其发送消息的人员的电子邮件。 请注意，在有效负载预览的&#x200B;**[!UICONTROL Header]**&#x200B;部分中，我们自动填充了许多预期有助于您完成工作的值。
-1. 选择“application/json”作为主体类型。
+1. Select“application/json”作为主体类型。
 1. 使用键“x-gw-ims-org-id”在标头中传递您的IMS组织ID。 对于值，请使用您的IMS组织ID (&quot;XXX@AdobeOrg&quot;)。
 
 以下是流摄取API事件的示例：

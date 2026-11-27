@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 更改属性
 description: 了解如何更改属性
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: 06d26078-b9b8-4dc4-918d-0f2426d00f54
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 10%
-
+source-wordcount: '617'
+ht-degree: 11%
 ---
-
 # 更改属性 {#concept_prq_wqt_52b}
 
 

@@ -2,17 +2,13 @@
 product: adobe campaign
 title: distinctCountWithNull
 description: 了解函数distinctCountWithNull
-feature: Journeys
-role: Developer
-level: Experienced
+badge: label="旧版" type="Informative"
 exl-id: b8380d30-160e-45c2-b187-34eb42845923
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '50'
-ht-degree: 32%
-
+source-wordcount: '51'
+ht-degree: 33%
 ---
-
 # distinctCountWithNull {#distinctCountWithNull}
 
 计算不同值（包括空值）的数量。

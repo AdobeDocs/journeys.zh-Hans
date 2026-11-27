@@ -2,25 +2,14 @@
 product: adobe campaign
 title: 快速入门
 description: 了解设置 Journey Orchestration 的主要步骤并构建您的第一个历程。
-feature: Journeys
-role: User
-level: Beginner
+badge: label="旧版" type="Informative"
 exl-id: fe7bb5fe-7b5e-46da-8ef8-ae9401522c03
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-    internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '380'
+source-wordcount: '381'
 ht-degree: 100%
 ---
 # 快速入门{#concept_y4b_4qt_52b}

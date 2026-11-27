@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 构建旅程 — 高级
 description: 了解如何构建高级用例历程
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: cca6ed3c-e151-4494-9e2d-9ed504bfc54b
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '912'
+source-wordcount: '913'
 ht-degree: 97%
-
 ---
-
 # 构建历程 {#concept_owm_kdy_w2b}
 
 

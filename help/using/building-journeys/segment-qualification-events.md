@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 细分资格筛选事件
 description: 了解细分资格筛选事件
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: e8e54dbd-8178-4c70-907c-68eb4dc54da7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '854'
+source-wordcount: '855'
 ht-degree: 84%
-
 ---
-
 # 细分资格筛选事件 {#segment-qualification}
 
 
@@ -72,8 +68,8 @@ ht-degree: 84%
 
 有效负荷包含以下可以在条件和操作中使用的上下文信息：
 
-* 行为（入口、出口）
-* 资格筛选时间戳
+* 行为（进入、退出）
+* 鉴定时间戳
 * 客户细分 ID
 
 在&#x200B;**[!UICONTROL Segment qualification]**&#x200B;活动后的条件或操作中使用表达式编辑器时，您有权访问&#x200B;**[!UICONTROL SegmentQualification]**&#x200B;节点。 您可以选择&#x200B;**[!UICONTROL Last qualification time]**&#x200B;或&#x200B;**[!UICONTROL status]**（进入或退出）。

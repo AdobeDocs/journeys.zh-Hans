@@ -2,25 +2,14 @@
 product: adobe campaign
 title: URL 配置
 description: 了解URL配置
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: e7cba6c4-a231-44f9-927a-10115e7ab1dd
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '385'
+source-wordcount: '386'
 ht-degree: 16%
 ---
 # URL 配置 {#concept_gbg_1f1_2gb}
@@ -55,7 +44,7 @@ ht-degree: 16%
    >
    >定义自定义操作时只允许使用默认端口：80用于http，443用于https。
 
-1. 选择呼叫&#x200B;**[!UICONTROL Method]**：可以是&#x200B;**[!UICONTROL POST]**&#x200B;或&#x200B;**[!UICONTROL PUT]**。
+1. Select调用&#x200B;**[!UICONTROL Method]**：它可以是&#x200B;**[!UICONTROL POST]**&#x200B;或&#x200B;**[!UICONTROL PUT]**。
 1. 在&#x200B;**[!UICONTROL Headers]**&#x200B;部分中，定义要发送到外部服务的请求消息的HTTP标头：
    1. 要添加标题字段，请单击&#x200B;**[!UICONTROL Add a header field]**。
    1. 输入标题字段的键。

@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 历程字段
 description: 历程字段
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: 4d0245de-a2cf-44c6-93d2-3309a3314e5e
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '120'
-ht-degree: 51%
-
+source-wordcount: '121'
+ht-degree: 52%
 ---
-
 # 历程字段 {#sharing-journey-fields}
 
 

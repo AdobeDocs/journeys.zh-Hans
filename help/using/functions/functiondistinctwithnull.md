@@ -2,17 +2,13 @@
 product: adobe campaign
 title: distinctWithNull
 description: 了解distinctWithNull函数
-feature: Journeys
-role: Developer
-level: Experienced
+badge: label="旧版" type="Informative"
 exl-id: 65a904c1-14ff-42b3-8f03-abb97ef47625
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 5%
-
+source-wordcount: '170'
+ht-degree: 6%
 ---
-
 # distinctWithNull {#distinctWithNull}
 
 返回给定列表的不同值或对象。 如果列表至少有一个null条目，则返回的列表中将显示一个null条目。

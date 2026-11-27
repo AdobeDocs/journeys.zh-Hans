@@ -2,17 +2,13 @@
 product: adobe campaign
 title: distinctCount
 description: 了解distinctCount函数
-feature: Journeys
-role: Developer
-level: Experienced
+badge: label="旧版" type="Informative"
 exl-id: b7844bce-1286-4d9e-b9e6-619c2d467c91
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '50'
-ht-degree: 32%
-
+source-wordcount: '51'
+ht-degree: 33%
 ---
-
 # distinctCount{#distinctCount}
 
 计算不同值的数量，忽略空值。

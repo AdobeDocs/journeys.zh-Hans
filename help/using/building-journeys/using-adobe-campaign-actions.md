@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 使用Adobe Campaign操作
 description: 了解Adobe Campaign操作
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: b2e5c333-d0d8-4fe1-a6b8-5f2e6b3624a4
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '979'
+source-wordcount: '980'
 ht-degree: 11%
-
 ---
-
 # 使用 Adobe Campaign Standard {#using_campaign_action}
 
 

@@ -3,25 +3,14 @@ product: adobe campaign
 solution: Journey Orchestration
 title: 与外部系统集成
 description: 了解集成外部系统时的最佳实践
-feature: Journeys
-role: User
-level: Beginner
+badge: label="旧版" type="Informative"
 exl-id: e39218bd-fa6e-443f-9843-92b7a07070fa
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-    internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '1096'
+source-wordcount: '1097'
 ht-degree: 10%
 ---
 # 与外部系统集成 {#external-systems}

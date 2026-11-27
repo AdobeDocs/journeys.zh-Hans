@@ -2,25 +2,14 @@
 product: adobe campaign
 title: 创建历程报告
 description: 了解如何创建历程报告
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="旧版" type="Informative"
 exl-id: 0d2417e9-5b3f-442d-a00d-8b4df239d952
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '886'
+source-wordcount: '887'
 ht-degree: 8%
 ---
 # 创建历程报告 {#concept_rfj_wpt_52b}
@@ -46,7 +35,7 @@ ht-degree: 8%
 
 1. 在顶部菜单中，单击 **[!UICONTROL Home]**&#x200B;选项卡。
 
-1. 选择要报告的历程。
+1. Select要报告的旅程。
 
    请注意，您也可以在将鼠标悬停在历程列表中的历程上时，通过单击&#x200B;**报告**&#x200B;来访问报告。
 
@@ -124,7 +113,7 @@ ht-degree: 8%
    * **[!UICONTROL Background]**：允许您在单元格中显示或隐藏水平进度条。
    * **[!UICONTROL Include retries]**：允许您在结果中包含重试。 此项仅适用于&#x200B;**[!UICONTROL Sent]**&#x200B;和&#x200B;**[!UICONTROL Bounces + Errors]**。
 
-1. 选择一个或多个行，然后单击&#x200B;**[!UICONTROL Visualize]**&#x200B;图标。 添加了一个可视化图表以反映您选择的行。
+1. Select中的一行或多行，然后单击&#x200B;**[!UICONTROL Visualize]**&#x200B;图标。 添加了一个可视化图表以反映您选择的行。
 
    ![](../assets/dynamic_report_freeform_5.png)
 
@@ -158,7 +147,7 @@ ht-degree: 8%
 
    ![](../assets/dynamic_report_visualization_1.png)
 
-1. 向面板添加可视化图表后，报表将自动检测自由格式表中的数据。 选择可视化图表的设置。
+1. 向面板添加可视化图表后，报表将自动检测自由格式表中的数据。 Select可视化图表的设置。
 1. 如果您有多个自由格式表，请在&#x200B;**[!UICONTROL Data Source Settings]**&#x200B;窗口中选择要添加到图形中的可用数据源。 单击可视化图表标题旁边的彩色圆点，也可以使用此窗口。
 
    ![](../assets/dynamic_report_visualization_2.png)
