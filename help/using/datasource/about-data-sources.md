@@ -3,23 +3,11 @@ product: adobe campaign
 title: 关于数据源
 description: 了解如何配置数据源
 badge: label="旧版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 2371d2c9-3035-46ac-9c76-755fb453c24e
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '363'
 ht-degree: 95%
@@ -69,7 +57,7 @@ ht-degree: 95%
 
    ![](../assets/journey18.png)
 
-1. 然后，您可以将字段组添加到内置数据源（请参阅[此页面](../datasource/adobe-experience-platform-data-source.md)）或创建新的外部数据源（请参阅[此页面](../datasource/external-data-sources.md)）和关联的字段组（请参阅[&#128279;](../datasource/field-groups.md)此页面）。
+1. 然后，您可以将字段组添加到内置数据源（请参阅[此页面](../datasource/adobe-experience-platform-data-source.md)）或创建新的外部数据源（请参阅[此页面](../datasource/external-data-sources.md)）和关联的字段组（请参阅](../datasource/field-groups.md)此页面[）。
 
    ![](../assets/journey23.png)
 

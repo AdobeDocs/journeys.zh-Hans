@@ -4,23 +4,11 @@ product: adobe campaign
 title: Journey Orchestration 产品文档
 description: 有关实施和构建历程的简单操作说明，请参阅我们的 Adobe Journey Orchestration 指南。
 badge: label="旧版" type="Informative"
-feature: Journeys
-role: User
-level: Beginner
 exl-id: b1964a3c-9ed4-4ec4-b399-567b1d6a120f
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-    internal-label: Beginner
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '271'
 ht-degree: 100%

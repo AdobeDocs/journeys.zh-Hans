@@ -3,23 +3,11 @@ product: adobe campaign
 title: 关于适用于Journey Orchestration事件的ExperienceEvent架构
 description: 了解用于Journey Orchestration活动的ExperienceEvent架构
 badge: label="旧版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: ffec0d42-8632-4806-97df-da2a2372ca53
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '787'
 ht-degree: 10%
@@ -90,7 +78,7 @@ Adobe Experience Platform 让您可以定义架构之间的关系，以便将一
 
 >[!NOTE]
 >
->在[Experience Platform文档](https://experienceleague.adobe.com/docs/platform-learn/tutorials/schemas/configure-relationships-between-schemas.html?lang=zh-Hans)中了解有关架构关系的更多信息。
+>在[Experience Platform文档](https://experienceleague.adobe.com/docs/platform-learn/tutorials/schemas/configure-relationships-between-schemas.html?lang=en)中了解有关架构关系的更多信息。
 
 在Journey Orchestration中，您可以利用链接表中的所有字段：
 

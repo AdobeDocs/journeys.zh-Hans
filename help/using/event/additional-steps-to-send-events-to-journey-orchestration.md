@@ -3,23 +3,11 @@ product: adobe campaign
 title: 将事件发送到Journey Orchestration的其他步骤
 description: 了解将事件发送到Journey Orchestration的其他步骤
 badge: label="旧版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 11e337c6-5e05-4898-9953-b6b821af8fd1
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '380'
 ht-degree: 17%
@@ -112,4 +100,4 @@ ht-degree: 17%
 
 为了便于识别粘贴“数据”部分的位置，您可以使用JSON可视化工具，如[https://jsonformatter.curiousconcept.com](https://jsonformatter.curiousconcept.com)
 
-要排查流式引入API问题，请参阅此[页面](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/troubleshooting.html?lang=zh-Hans)。
+要排查流式引入API问题，请参阅此[页面](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/troubleshooting.html)。

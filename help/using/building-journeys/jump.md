@@ -3,11 +3,8 @@ product: adobe campaign
 title: 从一个历程到另一个历程
 description: 从一个历程到另一个历程
 badge: label="旧版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '833'
 ht-degree: 12%
@@ -81,8 +78,8 @@ ht-degree: 12%
 
    ![](../assets/jump2.png)
 
-1. 在&#x200B;**目标历程**&#x200B;字段中单击。
-列表会显示草稿、实时或测试模式中的所有历程版本。 使用其他命名空间或以&#x200B;**区段鉴别**&#x200B;历程开头的事件不可用。 还会过滤掉会创建循环模式的目标历程。
+1. 在&#x200B;**目标历程**字段中单击。
+列表会显示草稿、实时或测试模式中的所有历程版本。 使用其他命名空间或以**区段鉴别**&#x200B;历程开头的事件不可用。 还会过滤掉会创建循环模式的目标历程。
 
    ![](../assets/jump3.png)
 

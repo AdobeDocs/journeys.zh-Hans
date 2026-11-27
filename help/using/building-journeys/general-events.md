@@ -3,11 +3,8 @@ product: adobe campaign
 title: 一般事件
 description: 了解常规事件
 badge: label="旧版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 2951928b-baaa-47cd-8142-625bd4a33ecc
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '94'
 ht-degree: 84%

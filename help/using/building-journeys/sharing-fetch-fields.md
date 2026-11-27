@@ -3,11 +3,8 @@ product: adobe campaign
 title: journeyStep 事件数据提取字段
 description: journeyStep 事件数据提取字段
 badge: label="旧版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 4df471ae-c6b7-452e-8e44-a108d0da276f
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '431'
 ht-degree: 16%
