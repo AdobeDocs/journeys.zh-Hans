@@ -3,17 +3,16 @@ product: adobe campaign
 solution: Journey Orchestration
 title: 使用Adobe Campaign v7/v8操作
 description: 了解Adobe Campaign v7/v8操作
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 4e59a256-d494-4407-a0a8-a2523eb1084e
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '219'
+source-wordcount: '220'
 ht-degree: 44%
-
 ---
-
 # 使用 Adobe Campaign v7/v8 {#using_campaign_classic}
 
 

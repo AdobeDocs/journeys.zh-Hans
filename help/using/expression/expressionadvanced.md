@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 关于高级表达式编辑器
 description: 了解如何构建高级表达式
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '601'
+source-wordcount: '602'
 ht-degree: 88%
 ---
 # 关于高级表达式编辑器 {#concept_uyj_trt_52b}

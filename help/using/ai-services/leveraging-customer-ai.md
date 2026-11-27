@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 利用客户AI分数
 description: 利用客户AI分数
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '162'
+source-wordcount: '163'
 ht-degree: 34%
 ---
 # 利用客户人工智能 {#customer-ai}
@@ -34,7 +35,7 @@ ht-degree: 34%
 >_本文档参考已被 Journey Optimizer 取代的旧版 Journey Orchestration 资料。 如果您对访问 Journey Orchestration 或 Journey Optimizer 有任何疑问，请联系帐户团队。_
 
 
-客户人工智能是智能服务的一部分。 它有助于预测客户可能会做什么。 请参阅[文档](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/customer-ai/overview.html?lang=zh-Hans)。
+客户人工智能是智能服务的一部分。 它有助于预测客户可能会做什么。 请参阅[文档](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/customer-ai/overview.html)。
 
 借助客户人工智能，品牌商可利用流失率或转化率机器学习功能来建立分数，这些分数将在Adobe Experience Platform用户档案（实时客户用户档案）中作为用户档案属性提供。
 

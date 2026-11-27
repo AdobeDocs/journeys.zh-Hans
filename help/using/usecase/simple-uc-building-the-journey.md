@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 构建旅程 — 简单
 description: 了解如何构建简单的用例历程
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 22bcd7f4-03ee-4e4c-b221-9f14aeadded6
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '456'
+source-wordcount: '457'
 ht-degree: 50%
-
 ---
-
 # 构建历程{#concept_eyw_mcy_w2b}
 
 

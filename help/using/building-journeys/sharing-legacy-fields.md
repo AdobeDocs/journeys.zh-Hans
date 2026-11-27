@@ -1,18 +1,17 @@
 ---
 title: 步骤事件字段列表
 description: 旧版字段
+badge: label="旧版" type="Informative"
 feature: Journeys
 topic: Content Management
 role: User
 level: Intermediate
 exl-id: c3667870-4aa5-4693-b6b7-ef2a3de8658e
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '99'
-ht-degree: 76%
-
+source-wordcount: '100'
+ht-degree: 77%
 ---
-
 # 关于旧版字段 {#sharing-legacy-fields}
 
 

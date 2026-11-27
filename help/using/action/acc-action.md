@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 关于Campaign v7/v8集成
 description: 了解Campaign v7/v8集成
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '506'
-ht-degree: 21%
+source-wordcount: '507'
+ht-degree: 22%
 ---
 # 使用 Adobe Campaign v7/v8 {#integrating-with-adobe-campaign-classic}
 
@@ -56,7 +57,7 @@ Journey Orchestration 实例和 Campaign 实例之间的连接是在配置时通
 
 ## 先决条件
 
-在Campaign中，您需要创建和发布事务型消息及其关联的事件。 请参阅[Adobe Campaign文档](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/introduction/about-transactional-messaging.html?lang=zh-Hans#transactional-messaging)。
+在Campaign中，您需要创建和发布事务型消息及其关联的事件。 请参阅[Adobe Campaign文档](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/introduction/about-transactional-messaging.html#transactional-messaging)。
 
 您可以按照以下模式构建与每条消息对应的JSON有效负载。 然后，在Journey Orchestration中配置操作时，您会粘贴此有效负载（请参阅下文）
 

@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 历程步骤共享概述
 description: 历程步骤共享概述
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 95ca5fdb-38b7-47a0-b1a9-b1b26bf8e5f5
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '546'
+source-wordcount: '547'
 ht-degree: 15%
-
 ---
-
 # 历程步骤共享概述{#sharing-overview}
 
 
@@ -70,4 +69,4 @@ Journey Orchestration步骤事件可以链接到[Adobe Customer Journey Analytic
 
 * Customer Journey Analytics摄取“历程步骤事件”数据集。
 * 关联的“Journey Orchestration的历程步骤事件架构”中的&#x200B;**profileID**&#x200B;字段被定义为标识字段。 在Customer Journey Analytics中，您可以将此数据集链接到与基于人员的标识符具有相同值的任何其他数据集。
-* 如果要在Customer Journey Analytics中使用此数据集，请参阅此[文档](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html?lang=zh-Hans)以进行跨渠道历程分析。
+* 如果要在Customer Journey Analytics中使用此数据集，请参阅此[文档](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html)以进行跨渠道历程分析。

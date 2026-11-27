@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 选择命名空间
 description: 了解如何选择命名空间
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '260'
-ht-degree: 30%
+source-wordcount: '261'
+ht-degree: 31%
 ---
 # 选择命名空间 {#concept_ckb_3qt_52b}
 
@@ -45,7 +46,7 @@ ht-degree: 30%
 ![](../assets/primary-identity.png)
 
 
-从下拉列表中选择一个命名空间。
+Select下拉列表中的命名空间。
 
 ![](../assets/journey17.png)
 

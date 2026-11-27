@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 使用自定义操作
 description: 了解操作活动
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 9996d1eb-ddef-46dd-aaa9-c37fa9deb2f9
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '306'
+source-wordcount: '307'
 ht-degree: 26%
-
 ---
-
 # 使用自定义操作 {#section_f2c_hbg_nhb}
 
 
@@ -57,12 +56,12 @@ ht-degree: 26%
 
 如果需要，请指定动态标头字段的值：
 
-1. 选择历程中的自定义操作。
+1. Select历程中的自定义操作。
 1. 在配置窗格中，单击&#x200B;**[!UICONTROL URL Configuration]**&#x200B;部分中标题字段旁边的铅笔图标。
 
    ![](../assets/journey-dynamicheaderfield.png)
 
-1. 选择一个字段并单击&#x200B;**[!UICONTROL OK]**。
+1. Select一个字段，然后单击&#x200B;**[!UICONTROL OK]**。
 
 ## 操作参数
 

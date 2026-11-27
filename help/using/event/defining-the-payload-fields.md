@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 定义有效负载字段
 description: 了解如何定义有效负载字段
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '355'
+source-wordcount: '356'
 ht-degree: 20%
 ---
 # 定义有效负载字段 {#concept_yrw_3qt_52b}
@@ -37,7 +38,7 @@ ht-degree: 20%
 
 有效负载定义允许您选择系统预计从历程中的事件接收的信息，以及用于识别哪个人员与事件关联的键。 有效负载基于Experience Cloud XDM字段定义。 有关XDM的详细信息，请参阅[此页面](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html?lang=zh-Hans)。
 
-1. 从列表中选择XDM架构，然后单击&#x200B;**[!UICONTROL Payload]**&#x200B;字段或&#x200B;**[!UICONTROL Edit]**&#x200B;图标。
+1. 从列表中Select一个XDM架构，然后单击&#x200B;**[!UICONTROL Payload]**&#x200B;字段或&#x200B;**[!UICONTROL Edit]**&#x200B;图标。
 
    ![](../assets/journey8.png)
 
@@ -49,7 +50,7 @@ ht-degree: 20%
 
    ![](../assets/journey9.png)
 
-1. 选择您希望从事件接收的字段。 这些是业务用户在历程中将利用的字段。 它们还必须包含用于识别与事件关联的人员的键（请参阅[此页面](../event/defining-the-event-key.md)）。
+1. Select您希望从事件接收的字段。 这些是业务用户在历程中将利用的字段。 它们还必须包含用于识别与事件关联的人员的键（请参阅[此页面](../event/defining-the-event-key.md)）。
 
    ![](../assets/journey10.png)
 

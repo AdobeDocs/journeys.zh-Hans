@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 访问管理
 description: 了解有关访问管理的更多信息。
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '933'
+source-wordcount: '934'
 ht-degree: 88%
 ---
 # 访问管理{#concept_rfj_wpt_52b}
@@ -44,7 +45,7 @@ ht-degree: 88%
 要能够访问 [!DNL Journey Orchestration]，用户必须是：
 
 * 与权限 [!DNL Journey Orchestration]关联&#x200B;**[!UICONTROL product profile]**&#x200B;的一 [!DNL Journey Orchestration]部分。
-* [!DNL Adobe Experience Platform]&#x200B;**[!UICONTROL product profile]** 的一部分。 无需强制许可。 用户应具有从 [!DNL Journey Orchestration] 界面创建和编辑 Platform 区段的 **[!UICONTROL profile management]** 权限。 有关详细信息，请参见此 [&#x200B; 页面](https://experienceleague.adobe.com/docs/experience-platform/access-control/home.html?lang=zh-Hans#adobe-admin-console)。
+* [!DNL Adobe Experience Platform]**[!UICONTROL product profile]** 的一部分。 无需强制许可。 用户应具有从 [!DNL Journey Orchestration] 界面创建和编辑 Platform 区段的 **[!UICONTROL profile management]** 权限。 有关详细信息，请参见此 [ 页面](https://experienceleague.adobe.com/docs/experience-platform/access-control/home.html#adobe-admin-console)。
 
 在Admin Console中，您可以将以下现成的产品配置文件之一分配给用户：
 
@@ -103,7 +104,7 @@ ht-degree: 88%
 
    ![](../assets/do-not-localize/user_management_1.png)
 
-1. 选择您的新产品配置文件以开始管理权限。 在选项卡 **[!UICONTROL Users]** 中，将用户添加到您的产品配置文件。 有关详细信息，请参见此 [&#x200B; 页面](../about/access-management.md#assigning-product-profile)。
+1. 选择您的新产品配置文件以开始管理权限。 在选项卡 **[!UICONTROL Users]** 中，将用户添加到您的产品配置文件。 有关详细信息，请参见此 [ 页面](../about/access-management.md#assigning-product-profile)。
 
 1. 执行与上述步骤相同的步骤，以将 **[!UICONTROL Admin]** 添加到您的产品配置文件。
 
@@ -145,7 +146,7 @@ ht-degree: 88%
 
 1. 单击 **[!UICONTROL Add user]**。
 
-   您还可以将新用户添加到用户组以微调共享的权限集。 有关详细信息，请参见此 [&#x200B; 页面](https://helpx.adobe.com/cn/enterprise/using/user-groups.html)。
+   您还可以将新用户添加到用户组以微调共享的权限集。 有关详细信息，请参见此 [ 页面](https://helpx.adobe.com/cn/enterprise/using/user-groups.html)。
 
    ![](../assets/do-not-localize/user_management_3.png)
 

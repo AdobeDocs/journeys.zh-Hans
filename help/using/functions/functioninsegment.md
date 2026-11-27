@@ -2,6 +2,7 @@
 product: adobe campaign
 title: inSegment
 description: 了解inSegment中的函数
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '202'
-ht-degree: 5%
+source-wordcount: '203'
+ht-degree: 6%
 ---
 # inSegment {#inSegment}
 
@@ -41,7 +42,7 @@ ht-degree: 5%
 * 已实现：实体正在进入分部。
 * 退出：实体正在退出区段。
 
-只有具有&#x200B;**已实现**&#x200B;和&#x200B;**现有**&#x200B;区段参与状态的个人才会被视为该区段的成员。 有关如何评估区段的更多信息，请参阅[分段服务文档](https://experienceleague.adobe.com/docs/experience-platform/segmentation/tutorials/evaluate-a-segment.html?lang=zh-Hans#interpret-segment-results)。
+只有具有&#x200B;**已实现**&#x200B;和&#x200B;**现有**&#x200B;区段参与状态的个人才会被视为该区段的成员。 有关如何评估区段的更多信息，请参阅[分段服务文档](https://experienceleague.adobe.com/docs/experience-platform/segmentation/tutorials/evaluate-a-segment.html?lang=en#interpret-segment-results)。
 
 `IF inSegment('segmentName') == true`表示您拥有segmentMembership且状态为entered/existing。
 

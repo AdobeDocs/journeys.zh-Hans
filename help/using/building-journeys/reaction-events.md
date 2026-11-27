@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 反应事件
 description: 了解反应事件
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 2f2a2905-1521-48d9-b593-9b31238282a5
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '475'
+source-wordcount: '476'
 ht-degree: 13%
-
 ---
-
 # 反应事件 {#section_dhx_gss_dgb}
 
 
@@ -48,7 +47,7 @@ ht-degree: 13%
 >
 >反应事件无法跟踪在其他历程中发生的电子邮件、短信或推送操作。
 >
->反应事件跟踪“已跟踪”类型链接的点击次数（请参阅此[页面](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html?lang=zh-Hans#about-tracked-urls)）。 未考虑退订和镜像页面链接。
+>反应事件跟踪“已跟踪”类型链接的点击次数（请参阅此[页面](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html#about-tracked-urls)）。 未考虑退订和镜像页面链接。
 
 >[!IMPORTANT]
 >

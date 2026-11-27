@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 关于操作活动
 description: 了解操作活动
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 5436602f-af7a-41db-8b10-d3d28a6d0cd0
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '231'
+source-wordcount: '232'
 ht-degree: 44%
-
 ---
-
 # 关于操作活动 {#concept_hbj_hrt_52b}
 
 
@@ -29,7 +28,7 @@ ht-degree: 44%
 
 ![](../assets/journey58.png)
 
-这些活动代表各种的可用通信渠道。 您可以将它们组合在一起，创建跨渠道方案。
+这些活动代表不同的可用通信渠道。 您可以将它们组合在一起，创建跨渠道方案。
 
 如果您有Adobe Campaign Standard，则以下现成的操作活动可用： **[!UICONTROL Email]**、**[!UICONTROL Push]**&#x200B;和&#x200B;**[!UICONTROL SMS]**。 请参见[此页面](../building-journeys/using-adobe-campaign-actions.md)。
 

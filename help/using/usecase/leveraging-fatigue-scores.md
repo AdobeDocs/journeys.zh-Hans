@@ -5,9 +5,10 @@ description: 了解如何在历程中利用疲劳分数
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="旧版" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '263'
 ht-degree: 7%
 ---
 
@@ -17,7 +18,7 @@ ht-degree: 7%
 
 >[!NOTE]
 >
->预测疲劳得分功能仅适用于使用[Adobe Experience Platform Data Connector](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html?lang=zh-Hans)的客户。
+>预测疲劳得分功能仅适用于使用[Adobe Experience Platform Data Connector](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html)的客户。
 
 ## 配置事件 {#section_ptb_ws1_ffb}
 
@@ -28,7 +29,7 @@ ht-degree: 7%
 执行以下步骤以选择内置数据源中的疲劳得分字段：
 
 1. 在菜单窗格中，选择&#x200B;**[!UICONTROL Admin]**。 在&#x200B;**[!UICONTROL Data sources]**&#x200B;部分中，单击&#x200B;**[!UICONTROL Manage]**。
-1. 选择内置的Adobe Experience Platform数据源。
+1. Select内置的Adobe Experience Platform数据源。
 
    ![](../assets/journey23.png)
 

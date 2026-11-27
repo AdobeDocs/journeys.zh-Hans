@@ -1,18 +1,17 @@
 ---
 title: 步骤事件字段列表
 description: 步骤事件字段列表
+badge: label="旧版" type="Informative"
 feature: Journeys
 topic: Content Management
 role: User
 level: Intermediate
 exl-id: b7568080-b88c-415c-9d3f-cc1361664838
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '360'
+source-wordcount: '361'
 ht-degree: 31%
-
 ---
-
 # 步骤事件字段列表 {#sharing-field-list}
 
 

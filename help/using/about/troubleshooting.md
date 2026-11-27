@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 疑难解答
 description: 了解有关故障排除的更多信息
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1091'
+source-wordcount: '1092'
 ht-degree: 87%
 ---
 # 疑难解答{#concept_nlv_bcv_2fb}
@@ -67,7 +68,7 @@ ht-degree: 87%
 
 您可以检查通过这些工具发送的 API 调用是否正确发送。 如果返回错误，则表示您的调用有问题。 再次检查负载、标头（特别是组织 ID）以及目标 URL。 您可以询问管理员应访问的正确 URL。
 
-事件不会直接从源推送到 [!DNL Journey Orchestration]。 事实上，[!DNL Journey Orchestration]依赖于Adobe Experience Platform的流摄取API。 因此，如果出现与事件相关的问题，您可以参阅[此页面](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/troubleshooting.html?lang=zh-Hans)，以了解流摄取 API 故障排除。
+事件不会直接从源推送到 [!DNL Journey Orchestration]。 事实上，[!DNL Journey Orchestration]依赖于Adobe Experience Platform的流摄取API。 因此，如果出现与事件相关的问题，您可以参阅[此页面](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/troubleshooting.html)，以了解流摄取 API 故障排除。
 
 ## 检查人员是否进入历程{#section_x4v_zzs_dgb}
 

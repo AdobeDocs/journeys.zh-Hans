@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 从一个历程到另一个历程
 description: 从一个历程到另一个历程
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '748'
-ht-degree: 13%
-
+source-wordcount: '833'
+ht-degree: 12%
 ---
-
 # 从一个历程到另一个历程 {#jump}
 
 
@@ -82,8 +81,8 @@ ht-degree: 13%
 
    ![](../assets/jump2.png)
 
-1. 在&#x200B;**目标历程**&#x200B;字段中单击。
-列表会显示草稿、实时或测试模式中的所有历程版本。使用其他命名空间或以&#x200B;**区段鉴别**&#x200B;历程开头的事件不可用。还会过滤掉会创建循环模式的目标历程。
+1. 在&#x200B;**目标历程**字段中单击。
+列表会显示草稿、实时或测试模式中的所有历程版本。 使用其他命名空间或以**区段鉴别**&#x200B;历程开头的事件不可用。 还会过滤掉会创建循环模式的目标历程。
 
    ![](../assets/jump3.png)
 
@@ -91,8 +90,8 @@ ht-degree: 13%
    >
    >您可以单击右侧的&#x200B;**打开目标历程**&#x200B;图标，以在新选项卡中打开目标历程。
 
-1. 选择要跳转到的目标历程。
-**First event**&#x200B;字段已使用目标历程第一个事件的名称预填充。如果您的目标历程包含多个事件，则仅允许在第一个事件中使用&#x200B;**[!UICONTROL Jump]**。
+1. Select要跳转到的目标历程。
+**First event**&#x200B;字段已使用目标历程第一个事件的名称预填充。 如果您的目标历程包含多个事件，则仅允许在第一个事件中使用&#x200B;**[!UICONTROL Jump]**。
 
    ![](../assets/jump4.png)
 

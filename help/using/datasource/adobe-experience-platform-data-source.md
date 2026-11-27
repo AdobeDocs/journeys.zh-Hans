@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Adobe Experience Platform 数据源
 description: 了解如何配置Adobe Experience Platform数据源
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '416'
+source-wordcount: '417'
 ht-degree: 25%
 ---
 # Adobe Experience Platform 数据源 {#concept_zrb_nqt_52b}
@@ -56,8 +57,8 @@ Adobe Experience Platform数据源定义与实时客户资料服务的连接。 
 
    ![](../assets/journey24.png)
 
-1. 从&#x200B;**[!UICONTROL Schema]**&#x200B;下拉列表中选择架构。 此字段列出Adobe Experience Platform中可用的配置文件和Experience Events架构。 未在[!DNL Journey Orchestration]中执行架构创建。 它在Adobe Experience Platform中执行。
-1. 选择要使用的字段。
+1. 从&#x200B;**[!UICONTROL Schema]**&#x200B;下拉列表中Select架构。 此字段列出Adobe Experience Platform中可用的配置文件和Experience Events架构。 未在[!DNL Journey Orchestration]中执行架构创建。 它在Adobe Experience Platform中执行。
+1. Select要使用的字段。
 1. 单击&#x200B;**[!UICONTROL Save]**。
 
 将光标放在字段组的名称上时，您会在右侧看到两个图标。 它们允许您删除和复制字段组。 请注意，仅当字段组未在任何实时或草稿历程中使用（**[!UICONTROL Used in]**&#x200B;字段中显示的信息）时，**[!UICONTROL Delete]**&#x200B;图标才可用。

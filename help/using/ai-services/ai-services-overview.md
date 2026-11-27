@@ -2,6 +2,7 @@
 product: adobe campaign
 title: AI服务概述
 description: AI服务概述
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '139'
+source-wordcount: '140'
 ht-degree: 58%
 ---
 # 关于 AI 集成 {#ai-overview}
@@ -36,7 +37,7 @@ ht-degree: 58%
 
 与智能服务集成允许您在客户体验用例中利用人工智能和机器学习的强大功能。 借助此功能，营销分析人员可使用商业级别配置来设置特定于公司需求的预测，而无需具备数据科学专业知识。
 
-有关Intelligent Services的详细信息，请参阅[文档](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/home.html?lang=zh-Hans)。
+有关Intelligent Services的详细信息，请参阅[文档](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/home.html)。
 
 此集成允许您利用客户预测，请参阅[利用客户人工智能](../ai-services/leveraging-customer-ai.md)
 

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 创建事件
 description: 了解如何创建事件
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '602'
+source-wordcount: '603'
 ht-degree: 60%
 ---
 # 创建新事件 {#section_tbk_5qt_pgb}
@@ -65,7 +66,7 @@ ht-degree: 60%
    >
    >选择&#x200B;**[!UICONTROL System Generated]**&#x200B;类型时，只有具有eventID类型mixin的架构可用。 当您选择&#x200B;**[!UICONTROL Rule Based]**&#x200B;类型时，所有体验事件架构都可用。
 
-1. 对于基于规则的事件，请单击&#x200B;**[!UICONTROL Event ID condition]**&#x200B;字段中的。 使用简单表达式编辑器，定义系统将使用的条件，以识别将触发历程的事件。
+1. 对于基于规则的事件，请单击&#x200B;**[!UICONTROL Event ID condition]**字段中的。 使用简单表达式编辑器，定义系统将使用的条件，以识别将触发历程的事件。
    ![](../assets/alpha-event6.png)
 
    在我们的示例中，我们根据用户档案所在的城市编写了条件。 这意味着每当系统收到与此条件（**[!UICONTROL City]**&#x200B;字段和&#x200B;**[!UICONTROL Paris]**&#x200B;值）匹配的事件，它就会将其传递到Journey Orchestration。

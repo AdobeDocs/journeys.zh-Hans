@@ -2,17 +2,16 @@
 product: adobe campaign
 title: distinct
 description: 了解distinct函数
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
 exl-id: 034e4d77-2f0e-4117-9fd4-b9e35ef71a39
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '151'
-ht-degree: 6%
-
+source-wordcount: '152'
+ht-degree: 7%
 ---
-
 # distinct {#distinct}
 
 返回给定列表的不同值或对象。 Null条目将被忽略。

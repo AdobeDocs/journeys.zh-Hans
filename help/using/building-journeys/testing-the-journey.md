@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 测试历程
 description: 了解历程测试
+badge: label="旧版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: be413905-0631-4229-a954-80a92651206d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1641'
+source-wordcount: '1642'
 ht-degree: 10%
-
 ---
-
 # 测试历程{#testing_the_journey}
 
 
@@ -28,7 +27,7 @@ ht-degree: 10%
 
 您可以在发布历程之前使用测试用户档案测试历程。 这使您可以分析个人如何在历程中流动，并在发布前进行故障排除。
 
-只有测试轮廓才能进入处于测试模式的历程。 您可以创建新的测试配置文件，或将现有配置文件转换为测试配置文件。 请参阅此[章节](../building-journeys/creating-test-profiles.md)。
+只有测试轮廓才能在测试模式下进入历程。 您可以创建新的测试配置文件，或将现有配置文件转换为测试配置文件。 请参阅此[章节](../building-journeys/creating-test-profiles.md)。
 
 要使用测试模式，请执行以下步骤：
 
@@ -146,7 +145,7 @@ curl -X POST \
 >
 >对于需要枚举的字段，将显示下拉列表。 选择一个可用值即可。
 
-如果您的历程包含多个事件，请使用下拉列表选择一个事件。 然后，对于每个事件，配置传递的字段和事件发送的执行。 界面可帮助您在事件有效载荷中传递正确的信息并确保信息类型正确无误。 测试模式会保存测试会话中使用的最后一个参数以供将来使用。
+如果您的历程包含多个事件，请使用下拉列表选择一个事件。 然后，对于每个事件，配置传递的字段以及事件发送的执行方式。 界面可帮助您在事件有效载荷中传递正确的信息并确保信息类型正确无误。 测试模式会保存测试会话中使用的最后一个参数以供将来使用。
 
 ![](../assets/journeytest4.png)
 
